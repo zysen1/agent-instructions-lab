@@ -4,7 +4,7 @@ Claude Code 提示词的新闻提供了一个更值得亲手验证的问题：�
 
 ## 先玩 30 秒：五条素材能剪出几秒？
 
-**[下载离线镜头表工作台](https://github.com/zysen1/agent-instructions-lab/raw/refs/heads/main/try.html)**。用电脑浏览器打开下载的 HTML，点「生成镜头表」。页面内置虚构教学数据，计算在本机完成，无需账号、API Key 或 Python。也可以导入自己的同格式 CSV。
+**[下载离线镜头表工作台和模板（ZIP）](https://github.com/zysen1/agent-instructions-lab/archive/refs/heads/main.zip)**。解压 ZIP，双击根目录的 `try.html`，点「生成镜头表」。页面内置虚构教学数据，计算在本机完成，无需账号、API Key 或 Python。也可以导入自己的同格式 CSV。
 
 你会看到可剪的是 **S01、S03、S05，共 10 秒**。S02 写着「本次可用」却没登记来源，S04 有来源但使用范围还待确认。页面会把两条送回待核区，并给出具体原因。在 CSV 副本中把 S04 的状态改成「本次可用」，再次导入：总时长变成 **14 秒**。在真实项目里，先由负责人核实使用范围，再改登记。工具负责按登记筛选。
 
